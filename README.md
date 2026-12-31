@@ -124,4 +124,4 @@ Windows / macOS / iOS / Android / Linux
 
 ---
 
-更新日期：2026年12月29日
+更新日期：2026年12月31日
